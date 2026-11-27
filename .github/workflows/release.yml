@@ -1,0 +1,33 @@
+name: Release
+
+# Run by hand after the version in .claude-plugin/plugin.json and CHANGELOG.md are updated on main.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - run: python -m unittest discover -s skills/transcribing-archive-core/scripts
+      - run: python .github/check_plugin.py
+      - name: Release notes from the changelog
+        id: notes
+        run: |
+          version="$(python -c "import json; print(json.load(open('.claude-plugin/plugin.json'))['version'])")"
+          awk -v v="$version" '$0 ~ "^## \\[" v "\\]" {on=1; next} /^## \[/ {on=0} on' CHANGELOG.md > notes.md
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+      - name: Tag and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v${{ steps.notes.outputs.version }}" \
+            --title "Transcribing skills ${{ steps.notes.outputs.version }}" \
+            --notes-file notes.md --target "$GITHUB_SHA"

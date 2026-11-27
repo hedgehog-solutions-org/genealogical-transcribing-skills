@@ -1,0 +1,13 @@
+{
+  "name": "transcribing",
+  "version": "1.0.0",
+  "description": "Transcribe scans of archive books (civil registers, метричні книги, сповідні розписи) into t.json, a transcript in the Genealogical Document Spec with every doubtful reading marked.",
+  "author": {
+    "name": "Hedgehog Solutions",
+    "url": "https://github.com/hedgehog-solutions-org"
+  },
+  "homepage": "https://github.com/hedgehog-solutions-org/genealogical-transcribing-skills",
+  "repository": "https://github.com/hedgehog-solutions-org/genealogical-transcribing-skills",
+  "license": "MIT",
+  "keywords": ["genealogy", "archives", "transcription", "handwriting"]
+}

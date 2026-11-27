@@ -1,0 +1,15 @@
+{
+  "name": "hedgehog-solutions",
+  "description": "Tools by Hedgehog Solutions for transcribing archive documents.",
+  "owner": {
+    "name": "Hedgehog Solutions",
+    "url": "https://github.com/hedgehog-solutions-org"
+  },
+  "plugins": [
+    {
+      "name": "transcribing",
+      "source": "./",
+      "description": "Transcribe scans of archive books into a reviewed-ready transcript with every doubtful reading marked."
+    }
+  ]
+}

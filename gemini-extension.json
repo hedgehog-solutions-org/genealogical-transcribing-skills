@@ -1,0 +1,5 @@
+{
+  "name": "transcribing",
+  "version": "1.0.0",
+  "description": "Transcribe scans of archive books (civil registers, метричні книги, сповідні розписи) into a transcript with every doubtful reading marked."
+}

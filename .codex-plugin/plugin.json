@@ -1,0 +1,37 @@
+{
+  "name": "transcribing",
+  "version": "1.0.0",
+  "description": "Transcribe scans of archive books (civil registers, метричні книги, сповідні розписи) into t.json, a transcript in the Genealogical Document Spec with every doubtful reading marked.",
+  "author": {
+    "name": "Hedgehog Solutions",
+    "url": "https://github.com/hedgehog-solutions-org"
+  },
+  "homepage": "https://github.com/hedgehog-solutions-org/genealogical-transcribing-skills",
+  "repository": "https://github.com/hedgehog-solutions-org/genealogical-transcribing-skills",
+  "license": "MIT",
+  "keywords": [
+    "genealogy",
+    "archives",
+    "transcription",
+    "handwriting"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Transcribing",
+    "shortDescription": "Transcribe scans of archive books for genealogy",
+    "longDescription": "Turns a folder of scans of an archive book (civil registers, метричні книги, сповідні розписи) into a transcript in the Genealogical Document Spec, with every doubtful reading marked for a person to check.",
+    "developerName": "Hedgehog Solutions",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Transcribe the archive book in this folder of scans."
+    ],
+    "websiteURL": "https://github.com/hedgehog-solutions-org/genealogical-transcribing-skills",
+    "brandColor": "#FFF338",
+    "logo": "./.claude-plugin/icon.png"
+  }
+}
